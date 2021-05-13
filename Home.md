@@ -7,3 +7,9 @@
 4. Application hosted at localhost:4200
 
 
+##Angular bootstrap
+
+1. Flow starts from main.ts file. 
+2. main.ts
+
+
